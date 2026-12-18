@@ -4,19 +4,19 @@
     "url": "https://sputnik-84xb.onrender.com",
     "icon": "https://icons.duckduckgo.com/ip3/sputnik-84xb.onrender.com.ico",
     "slug": "sputnik",
-    "status": "up",
-    "uptime": "96.91%",
+    "status": "down",
+    "uptime": "96.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.04%",
-    "uptimeYear": "96.90%",
-    "time": 9030,
-    "timeDay": 56076,
-    "timeWeek": 26156,
-    "timeMonth": 25081,
-    "timeYear": 9034,
+    "uptimeYear": "96.92%",
+    "time": 9023,
+    "timeDay": 28115,
+    "timeWeek": 22282,
+    "timeMonth": 24277,
+    "timeYear": 9024,
     "dailyMinutesDown": {
-      "2026-04-14": 584,
+      "2026-04-14": 487,
       "2026-04-15": 577,
       "2026-04-16": 264,
       "2026-04-17": 240,
@@ -46,7 +46,8 @@
       "2026-08-25": 26,
       "2026-10-15": 28,
       "2026-10-14": 121,
-      "2026-12-08": 421
+      "2026-12-08": 421,
+      "2026-12-18": 0
     }
   }
 ]
